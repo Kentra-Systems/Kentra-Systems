@@ -1,6 +1,6 @@
 <div align="center">
 
-# Revix Systems
+# Kentra
 
 ## Modern software. Built with purpose.
 
