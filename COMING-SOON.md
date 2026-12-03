@@ -1,6 +1,6 @@
 # 🚧 Coming Soon
 
-Welcome to the **Revix Systems Roadmap**.
+Welcome to the **Kentra Roadmap**.
 
 This page provides an overview of the current development status across all projects, including what I'm working on now, what’s coming next, and where I plan to take my projects in the future.
 
@@ -50,7 +50,7 @@ Thank you for your patience and understanding while development progresses!
 
 # 💬 Stay Updated
 
-Want to keep up with the development of **Revix Systems**?
+Want to keep up with the development?
 
 Join my Discord community to:
 
@@ -59,7 +59,7 @@ Join my Discord community to:
 * 💡 Suggest new features and improvements
 * 🐞 Report bugs and issues
 * 👀 Get exclusive sneak peeks
-* ❤️ Help shape the future of Revix Systems
+* ❤️ Help shape the future
 
 ---
 
